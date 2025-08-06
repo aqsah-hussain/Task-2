@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenQuote - Elevate Your Day with Words That Matter</title>
+    <meta name="description" content="Discover inspiring quotes to elevate your day. Save favorites, share wisdom, and find motivation.">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-800 shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <h1 class="text-3xl font-bold text-gray-800 dark:text-white">
+                    <i class="fas fa-leaf text-green-500 mr-2"></i>ZenQuote
+                </h1>
+                <button id="themeToggle" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600 transition">
+                    <i class="fas fa-moon dark:hidden"></i>
+                    <i class="fas fa-sun hidden dark:inline"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Quote Card -->
+        <div class="max-w-2xl mx-auto">
+            <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 mb-8 transform transition-all duration-300 hover:scale-105">
+                <div class="text-center">
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-4xl text-green-500 mb-4"></i>
+                    </div>
+                    <blockquote id="quoteText" class="text-2xl font-light text-gray-700 dark:text-gray-200 mb-6 leading-relaxed">
+                        Loading your daily inspiration...
+                    </blockquote>
+                    <cite id="quoteAuthor" class="text-lg text-gray-500 dark:text-gray-400 font-medium">
+                        — ZenQuote
+                    </cite>
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="flex justify-center space-x-4 mt-8">
+                    <button id="newQuoteBtn" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-medium transition transform hover:scale-105">
+                        <i class="fas fa-sync-alt mr-2"></i>New Quote
+                    </button>
+                    <button id="bookmarkBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition transform hover:scale-105">
+                        <i class="fas fa-bookmark mr-2"></i>Save
+                    </button>
+                    <button id="tweetBtn" class="bg-sky-500 hover:bg-sky-600 text-white px-6 py-3 rounded-lg font-medium transition transform hover:scale-105">
+                        <i class="fab fa-twitter mr-2"></i>Tweet
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bookmarked Quotes -->
+            <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                <h2 class="text-2xl font-bold text-gray-800 dark:text-white mb-6 flex items-center">
+                    <i class="fas fa-bookmark text-yellow-500 mr-3"></i>
+                    Saved Quotes
+                </h2>
+                <div id="bookmarkedQuotes" class="space-y-4">
+                    <p class="text-gray-500 dark:text-gray-400 text-center py-8">
+                        No saved quotes yet. Start bookmarking your favorites!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-800 mt-16 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-600 dark:text-gray-400">
+                Made with <i class="fas fa-heart text-red-500"></i> for daily inspiration
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
